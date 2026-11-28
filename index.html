@@ -93,15 +93,14 @@
       width: 100%;
       max-width: 780px;
     }
-    .tile {
-      width: 100%;
-      aspect-ratio: 1/1;
-      border-radius: 0;
-      padding: 0;
-      cursor: pointer;
-      overflow: hidden;
-      position: relative;
-      transition: transform .12s, filter .12s, box-shadow .12s;
+ 
+      .tile > * {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
     }
     .tile:hover { transform: scale(1.025); filter: brightness(1.1); }
     .tile.empty { background: #282833; cursor: default; }
